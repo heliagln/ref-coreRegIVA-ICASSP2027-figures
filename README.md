@@ -3,6 +3,15 @@
 Supplementary figures for "Coreset-Based Subset Regression for Improved
 Sensitivity in Multi-Subject fMRI Analyses".
 
+## Fig. 1 — Overview of ref-coreRegIVA
+A coreset of subjects is selected by weighted kernel herding (WKH), and reference-guided
+regIVA-G is applied within this coreset using the Neuromark references. The resulting
+sources are added to the references to form an enlarged regressor set, used to regress
+the remaining subjects with either the Rayleigh quotient (ref-coreRegIVA-Ray) or the
+difference-based objective (ref-coreRegIVA-D).
+
+![](fig1/fig1_pipeline-overview.png)
+
 ## Fig. 2 — Temporal functional network connectivity (HC vs. SZ)
 For each pair of the 53 components (ordered by domain: SC, AU, SM, VI, CC, DMN, CB),
 the correlation between their time courses is computed for every subject. A two-sample
