@@ -20,7 +20,7 @@ For each component (x-axis, grouped by domain), distribution across subjects of 
 correlation between the estimated source and its Neuromark reference (y-axis), shown
 separately for healthy controls (HC, green) and schizophrenia patients (SZ, red).
 Blue star: significant two-sample t-test (p < 0.05). Red star: significant two-sample
-KS test (α = 0.05). All tests FDR-corrected.
+KS test (α = 0.05). All tests are FDR-corrected.
 
 (a) Reference-guided regIVA-G
 ![](fig3/fig3a_violin_ref-regIVA-G.png)
