@@ -7,19 +7,13 @@ Sensitivity in Multi-Subject fMRI Analyses".
 For each pair of the 53 components (ordered by domain: SC, AU, SM, VI, CC, DMN, CB),
 the correlation between their time courses is computed for every subject. A two-sample
 t-test then compares healthy controls (HC) and schizophrenia patients (SZ) for each pair,
-on pooled data from four sites after site-effect correction. Color shows the t-statistic
-([sign convention, e.g. positive: HC > SZ]).
+on pooled data from four sites after site-effect correction. Color shows the t-statistic.
 Upper triangle: all t-statistics. Lower triangle: significant t-statistics only
 (p < 0.05, FDR-corrected).
 
-(a) Reference-guided regIVA-G — 97 significant tests
-![](fig2/fig2a_fnc_ref-regIVA-G.png)
-
-(b) ref-coreRegIVA-Ray — 127 significant tests
-![](fig2/fig2b_fnc_ref-coreRegIVA-Ray.png)
-
-(c) ref-coreRegIVA-D — 126 significant tests
-![](fig2/fig2c_fnc_ref-coreRegIVA-D.png)
+| (a) Reference-guided regIVA-G — 97 tests | (b) ref-coreRegIVA-Ray — 127 tests | (c) ref-coreRegIVA-D — 126 tests |
+|---|---|---|
+| ![](fig2/fig2a_fnc_ref-regIVA-G.png) | ![](fig2/fig2b_fnc_ref-coreRegIVA-Ray.png) | ![](fig2/fig2c_fnc_ref-coreRegIVA-D.png) |
 
 ## Fig. 3 — Correlation with references (HC vs. SZ)
 For each component (x-axis, grouped by domain), distribution across subjects of the
